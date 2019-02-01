@@ -4,7 +4,7 @@
 | sl.no| "constraints"|
 |------|-----------------------|
  |1|Weight of the robot should not exceed 2 kg.|
- |2|The whole process should fit under the size of 50*30 sqcm.|
+ |2|The whole process should fit under the dimensional area of 50*30 sqcm.|
  |3|The cost of the robot should not exceed Rs.2000.|
  |4|The robot should sow the seed of 4to5 per minute.|
 
