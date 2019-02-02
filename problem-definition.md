@@ -1,5 +1,5 @@
   #  PROBLEM DEFINITION
- # CONSTRAINTS:
+ ##  CONSTRAINTS:
 
 | sl.no| "constraints"|
 |------|-----------------------|
@@ -11,7 +11,7 @@
  ## Revised problem definition 1.2:
  |The designed robot should not exceed the weight of 2 kg.and the whole process  should fit under the area of the 50*30 
   sqcm.The cost of the robot should not exceed Rs.2000 and the robot should sow the seed 4 to 5 per minute|
- # FUNCTIONS:
+  ##  FUNCTIONS:
 
  | sl.no| "Establish function" |
  |------|----------------------|
@@ -20,7 +20,7 @@
  |3|Robot should work under all the climatic condition.|
  |4|                                                    |
 
- ## Revised problem definition 1.3:
+ ###  Revised problem definition 1.3:
  |The designed robot should not exceed the weight of 2 kg.and the whole process  should fit under the area of the 50*30 
   sqcm.The cost of the robot should not exceed Rs.2000 and the robot should sow the seed 4 to 5 per minute|
  |The design robor estabish a function in a way that it can sense the type of soil that it has to work on.it can sense the 
