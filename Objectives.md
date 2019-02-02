@@ -1,4 +1,4 @@
-##  1.1 Identify clients objectives
+## ##  1.1 Identify clients objectives
 ###  Prepare a list of design objectives 
 |s.no|objectives|
 |----|----------|
@@ -20,3 +20,4 @@ Priority among various objectives is set through a technique called Pair-wise Co
 |low cost|0|0|****|0|0|0|
 |more storage of capacity of seeds|0|0|1|****|1|2|
 |user friendly|0|0|1|0|****|1|
+### Problem defination version 1.1
