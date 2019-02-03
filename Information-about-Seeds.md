@@ -16,16 +16,16 @@
 
 Components used
 
-|sl.no|coponents|
-|-----|---------|
-|1|DC Motor|
-|2|L293D Driver Circuit|
-|3|10 IR Sensor|
-|4|LCD|
-|5|Shaft|
-|6|Funnel|
-|7|Sprockets|
-|8|Joints and Fixtures|
-|9|Screws and Bearings||
-|10|Chains|
+|sl.no|coponents|links|
+|-----|---------|-----|
+|1|DC Motor|https://nevonprojects.com/automatic-seed-sowing-robot/|
+|2|L293D Driver Circuit|https://nevonprojects.com/automatic-seed-sowing-robot/|
+|3|10 IR Sensor|https://nevonprojects.com/automatic-seed-sowing-robot/|
+|4|LCD|https://nevonprojects.com/automatic-seed-sowing-robot/|
+|5|Shaft|https://nevonprojects.com/automatic-seed-sowing-robot/|
+|6|Funnel|https://nevonprojects.com/automatic-seed-sowing-robot/|
+|7|Sprockets|https://nevonprojects.com/automatic-seed-sowing-robot/|
+|8|Joints and Fixtures|https://nevonprojects.com/automatic-seed-sowing-robot/|
+|9|Screws and Bearings|https://nevonprojects.com/automatic-seed-sowing-robot/|
+|10|Chains|https://nevonprojects.com/automatic-seed-sowing-robot/|
 
