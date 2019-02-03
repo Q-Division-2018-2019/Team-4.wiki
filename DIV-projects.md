@@ -17,6 +17,13 @@ seed hopper:
 
 ![](https://cdn.instructables.com/FZK/9ADR/FBGW8F54/FZK9ADRFBGW8F54.LARGE.jpg?auto=webp&width=600)
 
+
 solar powered seed sowing machine:
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQix_FX3mSy5FhB2tD6LM8-HAYQ3J_A0R95-bLAjHsiuY8dSQY_7w)
+
+
+![](http://i.ytimg.com/vi/QooHpnYLj1w/hqdefault.jpg)
+
+
+![](https://i.ytimg.com/an_webp/5ycc5Slwtzo/mqdefault_6s.webp?du=3000&sqp=CPax2uIF&rs=AOn4CLDhVqTIDWApfOyHq4PCUqUZztnxqQ)
