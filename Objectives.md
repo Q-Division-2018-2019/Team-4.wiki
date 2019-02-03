@@ -24,10 +24,16 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 # Rank of the objectives :
 1.seeds should not get damaged.
+
 2.put the seeds in rows at desired depth.
+
 3.more storage capacity of seeds.
+
 4.user friendly.
+
 5.low cost.
 
 
 ### Problem defination version 1.1
+
+Design a bot in which seeds should not get damaged,put the seeds in rows at desired depth, storage capacity of seeds should be more, it should be user friendly and should cost less.
