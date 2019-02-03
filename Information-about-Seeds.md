@@ -13,3 +13,19 @@
 |Corn|7-8|4-5|
 |cotton seeds|6-7|4-4.5|
 |ground nut|8-9|4-4.5|
+
+Components used
+
+|sl.no|coponents|
+|-----|---------|
+|1|DC Motor|
+|2|L293D Driver Circuit|
+|3|10 IR Sensor|
+|4|LCD|
+|5|Shaft|
+|6|Funnel|
+|7|Sprockets|
+|8|Joints and Fixtures|
+|9|Screws and Bearings||
+|10|Chains|
+
