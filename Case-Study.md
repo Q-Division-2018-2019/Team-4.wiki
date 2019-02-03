@@ -18,3 +18,9 @@ Users: Preeti Baligar
 |Is the soil digging done manually or by the machine?|Function|By the machine|
 |Additional function done by the bot?|Function|Sprinkle water after sowing the seeds|
 |How should be the durability of the bot?|Function|It  should work in all kinds of climatic conditions|
+
+## Observations from lit survey
+
+|Observation from lit.survey|Requirements|
+|---------------------------|------------|
+|
