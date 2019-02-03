@@ -1,4 +1,4 @@
-# diy
+## diy
 link:
 
 https://www.instructables.com/id/Electric-seed-hopper-for-autonomous-gorilla-garden/
@@ -10,3 +10,13 @@ https://www.youtube.com/channel/UCvFyam3PXiHlhAhImI9YHNw
 https://www.youtube.com/watch?v=RFJJ32gDV_Y
 
 https://www.youtube.com/watch?v=5ycc5Slwtzo
+
+## similar pics
+
+seed hopper:
+
+![](https://cdn.instructables.com/FZK/9ADR/FBGW8F54/FZK9ADRFBGW8F54.LARGE.jpg?auto=webp&width=600)
+
+solar powered seed sowing machine:
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQix_FX3mSy5FhB2tD6LM8-HAYQ3J_A0R95-bLAjHsiuY8dSQY_7w)
