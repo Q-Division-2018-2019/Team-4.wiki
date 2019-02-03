@@ -1,12 +1,18 @@
 # Case Study
 ## Need Statement: Seed Sowing Bot
 Designers: Tejashwini Kulkarni, Rajeshwari Navalur, Vishal Sajjan, Rohankumar Hubballi
+
 Clients: Preeti Baligar
+
 Users: Preeti Baligar
 
 |Questions such as|This question helps the designers to|Answer to question|
 |-----------------|------------------------------------|------------------|
-|What type of seeds can be sown?|Function|Dry seeds|
 |In which soil the machine is supposed to be used?|Objective|Black Soil|
-|Which seed are you going to sow?|Objective|
+|Which seed are you going to sow?|Objective|User based|
+|What kind of power supply should be given to the bot?|Objectives|ac supply or battery backup|
+|What is the quantity of seeds to be stored?|Constraints|1 kg|
+|How much money are you ready to invest?|Constraints|Rs.4000|
+|What are the dimensional area of the bot?|Constraint|50-30 sq cm|
+|How many seeds should be sown in one minute?|Constraint|3-4|
 |
