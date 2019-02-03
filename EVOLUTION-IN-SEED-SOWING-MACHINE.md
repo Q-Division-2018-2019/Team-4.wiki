@@ -8,6 +8,12 @@ In India 70% of the population is dependent on agriculture. Few day ago most of 
 ![](https://upload.wikimedia.org/wikipedia/commons/7/72/ChineseSeedDrill1637.jpg)
 
 
+
+The idea for dropping seeds through a tube first appeared in Mesopotamia about 1500 B. C.  In 1701 Jethro Tull invented the first seed drill.  The implement would cut small channels into the soil and the seed would be dropped into the channel.  Before this time seeds were usually planted by a method known as broadcasting.   Broadcasting is simply throwing seeds onto the ground.  The seed drill had many advantages to the broadcasting system.  First a much higher percentage of seed came to produce crops.  Less seed was lost to birds or other animals.  Finally, with rows, it was much easier for the farmer to weed his crop.  Jethro Tull's invention was met with skepticism and not really appreciated or accepted till after his death in 1741. (14F)
+
+![](http://historylink101.com/lessons/farm-city/simple_seed_dril.jpg)
+
+
 The first known European seed sowing machine was attributed to Camillo Torello and patented by the Venetian Senate in 1566. A seed sowing machine was described in detail by Tadeo Cavalina of Bologna in 1602. In England, the seed drill was further refined by Jethro Tull in 1701 in the Agricultural Revolution. However, seed sowing machine of this and successive types were both expensive and unreliable, as well as fragile. Seed drills would not come into widespread use in Europe until the mid to late 19th century, when manufacturing advances such as machine tools, die forging and metal stamping allowed large scale precision manufacturing of metal parts.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/1902_Monitor_seed_drill_detail.jpg/330px-1902_Monitor_seed_drill_detail.jpg)
