@@ -1,7 +1,7 @@
 ## Types of seeds
 
 
-|seed name|diameter(in mm)|dept at which seeds to be sowed (in cm)|
+|Seed name|Diameter(in mm)|Dept at which seeds to be sowed (in cm)|
 |---------|---------------|---------------------------------------|
 |Green gram|5-6|4|
 |Wheat|2-3|3.8-4.5|
@@ -16,7 +16,7 @@
 
 Components used
 
-|sl.no|coponents|links|
+|Sl.no|Components|Links|
 |-----|---------|-----|
 |1|DC Motor|https://nevonprojects.com/automatic-seed-sowing-robot/|
 |2|L293D Driver Circuit|https://nevonprojects.com/automatic-seed-sowing-robot/|
