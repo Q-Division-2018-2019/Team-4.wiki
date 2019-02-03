@@ -26,4 +26,4 @@ Users: Preeti Baligar
 |Based on the type of seed|The depth at which the seed to be sown is 2-5 cm|
 |Based on the  cost of other products on the market|Cost should be between Rs.3000-4000|
 |Based on the portability of the bot|The weigth of the bot should be 4 Kg|
-|Based on the storage of seeds|seeds should be stored in a hygienic way|
+|Based on the storage of seeds|Seeds should be stored in a hygienic way|
