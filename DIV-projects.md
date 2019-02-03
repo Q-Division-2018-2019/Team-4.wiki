@@ -43,3 +43,5 @@ Seed Sowing Robot Abdulrahman,  Mangesh Koli,  Umesh Kori,  Ahmadakbar Departmen
  
 Agriculture Seed Sowing Equipments: A Review D.Ramesh , H.P. Girishkumar M.tech student, Product Design and manufacturing 1Asst.Professor, department of Industrial Engineering and management. 
 SSIT, Tumkur, 572105, Karnataka, India 
+
+https://www.instructables.com/id/Electric-seed-hopper-for-autonomous-gorilla-garden/
