@@ -14,8 +14,7 @@
 |cotton seeds|6-7|4-4.5|
 |ground nut|8-9|4-4.5|
 
-
-# Components used
+## Components used
 |Sl.no|Components|Links|
 |-----|---------|-----|
 |1|DC Motor|https://nevonprojects.com/automatic-seed-sowing-robot/|
