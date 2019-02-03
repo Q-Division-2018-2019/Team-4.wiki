@@ -27,3 +27,6 @@ solar powered seed sowing machine:
 
 
 ![](https://i.ytimg.com/an_webp/5ycc5Slwtzo/mqdefault_6s.webp?du=3000&sqp=CPax2uIF&rs=AOn4CLDhVqTIDWApfOyHq4PCUqUZztnxqQ)
+
+
+![](https://user-images.githubusercontent.com/46896333/52174417-4e716c80-27b9-11e9-8089-a5e3280b2536.PNG)
