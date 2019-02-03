@@ -16,4 +16,5 @@ Users: Preeti Baligar
 |What are the dimensional area of the bot?|Constraint|50-30 sq cm|
 |How many seeds should be sown in one minute?|Constraint|3-4|
 |Is the soil digging done manually or by the machine?|Function|By the machine|
-|
+|Additional function done by the bot?|Function|Sprinkle water after sowing the seeds|
+|How should be the durability of the bot?|Function|It  should work in all kinds of climatic conditions|
