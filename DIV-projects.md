@@ -30,3 +30,16 @@ solar powered seed sowing machine:
 
 
 ![](https://user-images.githubusercontent.com/46896333/52174417-4e716c80-27b9-11e9-8089-a5e3280b2536.PNG)
+
+## Reference:
+
+https://en.wikipedia.org/wiki/Seed_drill
+
+Solar Operated Automatic Seed Sowing Machine 
+ 
+Swetha S.1 and Shreeharsha G.H.2 
+
+Seed Sowing Robot Abdulrahman,  Mangesh Koli,  Umesh Kori,  Ahmadakbar Department of Computer Science and Engineering Theem College of Engineering Boisar (east), District Palghar Maharashtra – India 
+ 
+Agriculture Seed Sowing Equipments: A Review D.Ramesh , H.P. Girishkumar M.tech student, Product Design and manufacturing 1Asst.Professor, department of Industrial Engineering and management. 
+SSIT, Tumkur, 572105, Karnataka, India 
