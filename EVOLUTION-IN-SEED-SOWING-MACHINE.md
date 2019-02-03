@@ -5,9 +5,10 @@ In India 70% of the population is dependent on agriculture. Few day ago most of 
 
  Many research were take in order to modernize the seed sowing mechanism. While the Babylonians used primitive seed sowing machine around 1400 BCE, the invention never reached Europe. Multi-tube iron seed sowing machine were invented by the Chinese in the 2nd century BCE. This multi-tube seed drill has been credited with giving China an efficient food production system that allowed it to support its large population for millennia.This multi-tube seed sowing machine may have been introduced into Europe following contacts with China. In the Indian subcontinent, the seed sowing machine was in widespread use among peasants by the time of the Mughal Empire in the 16th century.
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/1902_Monitor_seed_drill_detail.jpg/330px-1902_Monitor_seed_drill_detail.jpg)
 
 The first known European seed sowing machine was attributed to Camillo Torello and patented by the Venetian Senate in 1566. A seed sowing machine was described in detail by Tadeo Cavalina of Bologna in 1602. In England, the seed drill was further refined by Jethro Tull in 1701 in the Agricultural Revolution. However, seed sowing machine of this and successive types were both expensive and unreliable, as well as fragile. Seed drills would not come into widespread use in Europe until the mid to late 19th century, when manufacturing advances such as machine tools, die forging and metal stamping allowed large scale precision manufacturing of metal parts.
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/1902_Monitor_seed_drill_detail.jpg/330px-1902_Monitor_seed_drill_detail.jpg)
 
 Early drills were small enough to be pulled by a single horse, and many of these remained in use into the 1930s. The availability of steam, and later gasoline tractors, however, saw the development of larger and more efficient seed sowing machine that allowed farmers to seed ever larger tracts in a single day.
 
