@@ -18,6 +18,12 @@ Priority among various objectives is set through a technique called Pair-wise Co
 |put the seeds in rows at desired depth|****|0|1|1|1|3|
 |seeds should not get damaged|1|****|1|1|1|4|
 |low cost|0|0|****|0|0|0|
-|more storage of capacity of seeds|0|0|1|****|1|2|
+|more storage capacity of seeds|0|0|1|****|1|2|
 |user friendly|0|0|1|0|****|1|
+# Rank of the objectives :
+1.seeds should not get damaged.
+2.put the seeds in rows at desired depth.
+3.more storage capacity of seeds.
+4.user friendly.
+5.low cost.
 ### Problem defination version 1.1
