@@ -10,6 +10,8 @@ The first known European seed sowing machine was attributed to Camillo Torello a
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/1902_Monitor_seed_drill_detail.jpg/330px-1902_Monitor_seed_drill_detail.jpg)
 
+1902 model 12-run seed drill produced by Monitor Manufacturing Company, Minneapolis, Minnesota
+
 Early drills were small enough to be pulled by a single horse, and many of these remained in use into the 1930s. The availability of steam, and later gasoline tractors, however, saw the development of larger and more efficient seed sowing machine that allowed farmers to seed ever larger tracts in a single day.
 
 Recent improvements to seed sowing allow seed-drilling without prior tilling. This means that soils subject to erosion or moisture loss are protected until the seed germinates and grows enough to keep the soil in place. This also helps prevent soil loss by avoiding erosion after tilling. The development of the seed sowing machine was one of the major innovations in pre-1900 farming technology.
