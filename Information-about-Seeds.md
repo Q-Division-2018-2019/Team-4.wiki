@@ -16,7 +16,6 @@
 
 
 ## Components used
-
 |Sl.no|Components|Links|
 |-----|---------|-----|
 |1|DC Motor|https://nevonprojects.com/automatic-seed-sowing-robot/|
