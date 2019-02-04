@@ -1,4 +1,4 @@
-## DIV projects
+## DIY projects
 link:
 
 https://www.instructables.com/id/Electric-seed-hopper-for-autonomous-gorilla-garden/
