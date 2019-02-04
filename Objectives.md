@@ -36,4 +36,4 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 ### Problem definition version 1.1
 
-Design a seed sowing bot in which seeds should not get damaged and it should put the seeds in rows at depth of 5 cm, storage capacity of seeds should be more, it should be user friendly and should cost less.
+Design a Wheat seed sowing bot in which seeds should not get damaged and it should put the seeds in rows at depth of 5 cm, storage capacity of seeds should be more, it should be user friendly and should cost less.
