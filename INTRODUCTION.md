@@ -5,7 +5,7 @@ farm activities,is a challenge for  scientists and engineers.
 
 
 
- In these days "AUTOMATION" play an important major role in many fields and disciplines. Some of the living creatures 
+ In these days "AUTOMATION" plays an important major role in many fields and disciplines. Some of the living creatures 
  have been replaced by the robots for our convenience.Robot is  a machiene that performs a operations using  instructions 
  in the form of the programme and signals.A seed drill is a device that sows the seeds for crops by metering out the 
  individual seeds, positioning them in the soil, and covering them to a certain average depth. This makes sure the seed 
