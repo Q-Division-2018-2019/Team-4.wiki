@@ -2,7 +2,7 @@
 ###  Prepare a list of design objectives 
 |s.no|objectives|
 |----|----------|
-|1|Put the seed in rows at desired depth|
+|1|Put the seed in rows at depth of 5 cm|
 |2|Seeds should not get damaged|
 |3|Low cost|
 |4|more storage capacity of seeds|
@@ -13,9 +13,9 @@
 Priority among various objectives is set through a technique called Pair-wise Comparision Chart(pcc)
 
 
-|objectives|put the seed in rows at desired depth|seeds should not get damaged|low cost|more storage of capacity of seeds|user friendly|score|
+|objectives|put the seed in rows at depth of 5 cm|seeds should not get damaged|low cost|more storage of capacity of seeds|user friendly|score|
 |----------|------------------------------------|----------------------------|--------|----------------------------------------|-------------|-----|
-|Put the seeds in rows at desired depth|****|0|1|1|1|3|
+|Put the seeds in rows at depth of 5 cm|****|0|1|1|1|3|
 |Seeds should not get damaged|1|****|1|1|1|4|
 |Low cost|0|0|****|0|0|0|
 |More storage capacity of seeds|0|0|1|****|1|2|
@@ -25,7 +25,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 # Rank of the objectives :
 1.Seeds should not get damaged.
 
-2.Put the seeds in rows at desired depth.
+2.Put the seeds in rows at depth of 5 cm.
 
 3.More storage capacity of seeds.
 
@@ -36,4 +36,4 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 ### Problem definition version 1.1
 
-Design a seed sowing bot in which seeds should not get damaged and it should put the seeds in rows at desired depth, storage capacity of seeds should be more, it should be user friendly and should cost less.
+Design a seed sowing bot in which seeds should not get damaged and it should put the seeds in rows at depth of 5 cm, storage capacity of seeds should be more, it should be user friendly and should cost less.
