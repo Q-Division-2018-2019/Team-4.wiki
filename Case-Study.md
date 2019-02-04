@@ -13,7 +13,7 @@ Users: Preeti Baligar
 |What kind of power supply should be given to the bot?|Objectives|ac supply or battery backup|
 |What is the quantity of seeds to be stored?|Constraints|1 kg|
 |How much money are you ready to invest?|Constraints|Rs.4000|
-|What are the dimensional area of the bot?|Constraint|50-30 sq cm|
+|What are the dimensional area of the bot?|Constraint|50*30 sq cm|
 |How many seeds should be sown in one minute?|Constraint|3-4|
 |Is the soil digging done manually or by the machine?|Function|By the machine|
 |Additional function done by the bot?|Function|Sprinkle water after sowing the seeds|
