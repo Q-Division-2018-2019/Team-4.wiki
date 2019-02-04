@@ -11,7 +11,7 @@ https://www.youtube.com/watch?v=RFJJ32gDV_Y
 
 https://www.youtube.com/watch?v=5ycc5Slwtzo
 
-## similar pics
+## Similar Projects
 
 seed hopper:
 
