@@ -5,7 +5,7 @@ https://www.instructables.com/id/Electric-seed-hopper-for-autonomous-gorilla-gar
 
 https://www.youtube.com/watch?v=d29fEZtLB-4
 
-https://www.youtube.com/channel/UCvFyam3PXiHlhAhImI9YHNw
+https://www.youtube.com/watch?v=ZC2-XN-yzO4
 
 https://www.youtube.com/watch?v=RFJJ32gDV_Y
 
