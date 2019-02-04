@@ -15,25 +15,25 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 |objectives|put the seed in rows at desired depth|seeds should not get damaged|low cost|more storage of capacity of seeds|user friendly|score|
 |----------|------------------------------------|----------------------------|--------|----------------------------------------|-------------|-----|
-|put the seeds in rows at desired depth|****|0|1|1|1|3|
-|seeds should not get damaged|1|****|1|1|1|4|
-|low cost|0|0|****|0|0|0|
-|more storage capacity of seeds|0|0|1|****|1|2|
-|user friendly|0|0|1|0|****|1|
+|Put the seeds in rows at desired depth|****|0|1|1|1|3|
+|Seeds should not get damaged|1|****|1|1|1|4|
+|Low cost|0|0|****|0|0|0|
+|More storage capacity of seeds|0|0|1|****|1|2|
+|User friendly|0|0|1|0|****|1|
 
 
 # Rank of the objectives :
-1.seeds should not get damaged.
+1.Seeds should not get damaged.
 
-2.put the seeds in rows at desired depth.
+2.Put the seeds in rows at desired depth.
 
-3.more storage capacity of seeds.
+3.More storage capacity of seeds.
 
-4.user friendly.
+4.User friendly.
 
-5.low cost.
+5.Low cost.
 
 
 ### Problem definition version 1.1
 
-Design a seed sowing bot in which seeds should not get damaged,put the seeds in rows at desired depth, storage capacity of seeds should be more, it should be user friendly and should cost less.
+Design a seed sowing bot in which seeds should not get damaged and it should put the seeds in rows at desired depth, storage capacity of seeds should be more, it should be user friendly and should cost less.
