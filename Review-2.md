@@ -13,3 +13,12 @@ The farmers are facing the problem of sowing the seeds of wheat at proper distan
 ||Sowing of seeds|
 ||Watering the seeds sown|
 
+# List the functions of the system shown in the video.
+
+|Sl.no|Functions|
+|-----|---------|
+|1.|Digging of soil|
+|2.|Sowing of seeds|
+|3.|Watering the sown seeds|
+|4.|Motion of bot|
+
