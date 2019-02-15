@@ -9,5 +9,14 @@
 
 # PUGH chart 
 
-|
+|Objectives|Weightage|Design Idea 1|Design Idea 2|Design idea 3|Design idea 4|
+|----------|---------|-------------|-------------|-------------|-------------|
+|Low cost|9|||||
+|Storage capacity||||||
+|user friendly||||||
+|seeds should not get damaged||||||
+|+score||||||
+|-score||||||
+|total||||||
 
+best idea selected is 
