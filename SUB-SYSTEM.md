@@ -26,7 +26,7 @@
   |--|--|-------|-----------------|------------|-------------|--------------|
   ||Energy|0|0|0|0|0|
   |Sowing |Data|0|0|0|0|0|
-  |unit|material||0|0|0|0|
+  |unit|material|0|0|0|0|0|
   ||spacial|0|0|1|0|0|
 
   ###   Sub system 3:Power suppply unit
