@@ -1,11 +1,17 @@
+# Below are the identified and prioritized objectives:
+1. Seeds should not be damaged
+1. Storage capacity
+1. Low cost
+1. User friendly 
+
 # Assign the Weightage for the stated  Objectives:
 
 |OBJECTIVES|WEIGHTAGE|
 |----------|---------|
-|Low cost|5|
-|Storage capacity|6|
-|User friendly|4|
 |Seeds should not get damaged|8|
+|Storage capacity|6|
+|Low cost|5|
+|User friendly|4|
 
 # PUGH chart 
 
@@ -19,7 +25,7 @@
 |-score||Datum|-27|0|-8|
 |total||0|-23|34|11|
 
-The best idea selected is DESIGN 3.
+**The best idea selected is DESIGN 3.**
 
 # Justification
 
