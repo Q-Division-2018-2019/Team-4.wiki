@@ -13,7 +13,7 @@
 |----------|---------|-------------|-------------|-------------|-------------|
 |Seeds should not get damaged|8|Datum|-|++|+|
 |Storage capacity|6|Datum|--|+|-|
-|Low cost|5|Datum|-|++|+|
+|Low cost|5|Datum|+|++|+|
 |User friendly|4|Datum|+|+|++|
 |+score||Datum|4|34|19|
 |-score||Datum|-27|0|-8|
@@ -25,15 +25,15 @@ The best idea selected is DESIGN 3.
 
 |Design Idea No|Objective|Score Given|Justification|
 |--------------|---------|-----------|-------------|
-|2|Seeds should not be damaged|-8||
-||storage capacity|-12||
-||low cost|-5||
-||user friendly|+4||
-|3|seed should not get damaged|+16||
-||Storage capacity|+6||
-||Low cost|+10||
-||User friendly|+4||
-|4|Seeds should not be damaged|-6||
-||storage capacity|-6||
-||low cost|+5||
-||user friendly|+8||
+|2|Seeds should not be damaged|-8|Due to sliding mechanism for seed dispensing there are high chances for the seeds to get crushed.|
+||storage capacity|-12|The storage capacity is comparatively less than the datum.|
+||low cost|+5|Since there is less subsystems, it comparatively less.| 
+||user friendly|+4|Comparatively it is more easy to use.|
+|3|seed should not get damaged|+16|The seed dispensing unit is safer |
+||Storage capacity|+6|storage capacity is comparatively more |
+||Low cost|+10|As there are less standard parts it costs less.|
+||User friendly|+4|it is comparatively easy to use.|
+|4|Seeds should not be damaged|-6|As the seeds are stored at height, when they fall due under gravity they get damaged.|
+||storage capacity|-6|Because of its geometrical shape ,it stores less seeds.|
+||low cost|+5|As there are relatively less standard parts , cost is less.|
+||user friendly|+8|it is relatively more comfortable to use.|
