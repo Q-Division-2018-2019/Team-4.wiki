@@ -13,6 +13,8 @@ The farmers are facing the problem of sowing the seeds of wheat at proper distan
 ||Sowing of seeds|
 ||Watering the seeds sown|
 
+![](https://user-images.githubusercontent.com/46896333/52901240-c793a980-3226-11e9-92fa-2393a5c8471c.PNG)
+
 # List the functions of the system shown in the video.
 
 |Sl.no|Functions|
@@ -22,3 +24,18 @@ The farmers are facing the problem of sowing the seeds of wheat at proper distan
 |3.|Watering the sown seeds|
 |4.|Motion of bot|
 
+## Functional tree
+
+![](https://user-images.githubusercontent.com/46896333/52901213-4805da80-3226-11e9-9513-ab56483d6d9f.PNG)
+
+
+##  Glass box
+
+
+![](https://user-images.githubusercontent.com/46896333/52901216-489e7100-3226-11e9-82bf-d64bdc660069.PNG)
+
+
+## Morphological chart
+
+![](https://user-images.githubusercontent.com/46896333/52901214-489e7100-3226-11e9-94c4-a462fa12b78f.PNG)
+![](https://user-images.githubusercontent.com/46896333/52901215-489e7100-3226-11e9-97d1-5091b166facc.PNG)
