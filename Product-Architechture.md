@@ -11,6 +11,7 @@
 
 ## Clustering of Sub systems:
 
+![](https://user-images.githubusercontent.com/46896333/52908995-4d0a6e80-32a6-11e9-9b05-7504f518f5d2.PNG)
 
 
  ## Interaction details:
