@@ -9,6 +9,10 @@
    |5| Movement unit|
    |6| Watering unit|
 
+## Clustering of Sub systems:
+
+
+
  ## Interaction details:
   
  ###   Sub system 1:Storage unit
