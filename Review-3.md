@@ -27,6 +27,8 @@
 
 **The best idea selected is DESIGN 3.**
 
+![](https://user-images.githubusercontent.com/46896333/52909096-349b5380-32a8-11e9-8b1d-bd17e2d5527e.jpg)
+
 # Justification
 
 |Design Idea No|Objective|Score Given|Justification|
