@@ -39,3 +39,21 @@ The farmers are facing the problem of sowing the seeds of wheat at proper distan
 
 ![](https://user-images.githubusercontent.com/46896333/52901214-489e7100-3226-11e9-94c4-a462fa12b78f.PNG)
 ![](https://user-images.githubusercontent.com/46896333/52901215-489e7100-3226-11e9-97d1-5091b166facc.PNG)
+
+## Concepts:
+
+### Concept 1
+
+![](https://user-images.githubusercontent.com/46896333/52909094-349b5380-32a8-11e9-8351-5da4a9f013c6.jpg)
+
+### Concept 2
+
+![](https://user-images.githubusercontent.com/46896333/52909095-349b5380-32a8-11e9-9376-099d2396591e.jpg)
+
+### Concept 3
+
+![](https://user-images.githubusercontent.com/46896333/52909096-349b5380-32a8-11e9-8b1d-bd17e2d5527e.jpg)
+
+### Concept 4
+
+![](https://user-images.githubusercontent.com/46896333/52909108-64e2f200-32a8-11e9-879d-2027c5b78972.jpeg)
