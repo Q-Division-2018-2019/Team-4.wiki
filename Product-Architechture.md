@@ -27,7 +27,7 @@
 
 Justification:
 
-There is transfer of materials that is seeds and water from storage unit to sowing unit. There is spacial contact between storage unit , sowing unit and watering unit. this storage is place above the cha 
+There is transfer of materials that is seeds and water from storage unit to sowing unit. There is spacial contact between storage unit and  sowing unit and also between storage unit watering unit. This storage  unit is place above the chassi. 
 
 
 
@@ -42,7 +42,7 @@ There is transfer of materials that is seeds and water from storage unit to sowi
 
 Justification:
 
-There is spacial contact between sowing unit and storage unit and also between sowing unit and digging unit. There connection through wire between  sowing unit power supply. the sowing unit is placed below the chassi. 
+There is spacial contact between sowing unit and storage unit and also between sowing unit and digging unit. There connection through wire between  sowing unit power supply. The sowing unit is placed below the chassi. 
 
 
  ###   Sub system 3:Power supply unit
@@ -56,7 +56,7 @@ There is spacial contact between sowing unit and storage unit and also between s
 
 Justification:
 
-There is flow of  energy from power supply unit to storage unit, sowing unit,digging unit, movement unit and watering unit. this power supply unit is placed above chassi.
+There is flow of  energy from power supply unit to storage unit, sowing unit,digging unit, movement unit and watering unit. This power supply unit is placed above chassi.
 
   ###   Sub system 4:Digging unit 
  
@@ -66,6 +66,11 @@ There is flow of  energy from power supply unit to storage unit, sowing unit,dig
   |Digging|Data|0|0|0|0|0|
   |unit|material|0|0|0|0|0|
   ||spacial|0|1|0|0|0|
+
+Justification:
+
+There is connection between digging unit and power supply unit through wire. This digging unit is placed below the chassi
+
 
 
    ###   Sub system 5:Movement unit
@@ -91,7 +96,7 @@ There is spacial contact between movement unit and digging unit. The movement un
   ||spacial|1|0|1|0|0|
 
 Justification:
-There is spacial contact that is channels between watering unit and storage unit.there is connection of wire between watering unit and power unit. the watering unit is placed above the chassi.  
+There is spacial contact that is channels between watering unit and storage unit.there is connection of wire between watering unit and power unit. The watering unit is placed above the chassi.  
 
  
 
