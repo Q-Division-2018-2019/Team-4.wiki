@@ -27,7 +27,7 @@
 
 Justification:
 
-There is transfer of materials that is seeds and water from storage unit to sowing unit. There is spacial contact between storage unit and  sowing unit and also between storage unit watering unit. This storage  unit is place above the chassi. 
+There is transfer of materials that is seeds and water from storage unit to sowing unit. There is spacial contact between storage unit and  sowing unit and also between storage unit watering unit. This storage  unit is place above the chassis. 
 
 
 
