@@ -1,0 +1,42 @@
+# Movement sub system
+
+## BILL OF MATERIALS:
+
+|Sl.no|Part Name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
+|-----|---------|------------------------------------------|--------------------------|-----------------|----------------------------|
+|1.|Base|Metal|Dimensions: 22 cm * 17 cm|1|Drilling of holes of required diameter|
+|2.|DC Motor clamps|Metal|Dimensions: 3 cm * 3 cm * 2 cm|4||
+|3.|DC Motors||30 RPM 12 V|4||
+|4.|DC Motor relay||Two channel relay|4||
+|5.|Wheels|Plastic|Diameter: 10 cm|4||
+|6.|Nuts and Bolts|Metal|3 mm diameter, 20 mm length|12||
+
+# Storage sub system
+
+## BILL OF MATERIALS:
+
+|Sl.no|Part Name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
+|-----|---------|------------------------------------------|--------------------------|-----------------|----------------------------|
+|1.|Box|Foam Board of 5 mm thickness|Dimensions: 10cm * 11cm * 7cm |1|Cutting of foam board and attaching the faces with the help of thumbpins|
+|2.|Nuts and Bolts|Metal|3 mm diameter 15 cm length|4||
+|3.|Pipe|Nylon rod|8 mm thickness, 5 cm length|1|Drilling a hole of 6 mm using Lathe machine|
+|4.|Thumbpins||2 cm length|12||
+
+# Sowing sub system
+
+## BILL OF MATERIALS
+
+|Sl.no|Part Name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
+|-----|---------|------------------------------------------|--------------------------|-----------------|----------------------------|
+|1.|Dispensing unit|Acrylic sheet|Circle of diameter 7 cm,with two slots of dimensions 5mm*5mm*5mm and a central hole of 2 cm diameter.it is covered by two circles of same diameter of thickness 2 mm|1|Laser cutting of the unit|
+|2.|Cover|Acrylic sheet|It is square in shape of dimension 8 cm * 8 cm with two slots at top and bottom and a slot for movement of dispensing unit|1|Laser cutting|
+|3.|Nylon rod|Nylon|Thickness of 2 cm |1|Drilling a hole of 1 cm deep|
+
+# Controlling sub system:
+
+## BILL OF MATERIALS:
+
+|Sl.no|Part Name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
+|-----|---------|------------------------------------------|--------------------------|-----------------|----------------------------|
+|1.|Aurdino Uno|||1||
+|2.|Bluetooth Module|
