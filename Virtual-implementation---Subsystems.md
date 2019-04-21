@@ -39,4 +39,4 @@
 |Sl.no|Part Name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
 |-----|---------|------------------------------------------|--------------------------|-----------------|----------------------------|
 |1.|Aurdino Uno|||1||
-|2.|Bluetooth Module|
+|2.|Bluetooth Module||HC 05|1||
