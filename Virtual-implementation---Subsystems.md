@@ -10,8 +10,16 @@
 |4.|DC Motor relay||Two channel relay|4||
 |5.|Wheels|Plastic|Diameter: 10 cm|4||
 |6.|Nuts and Bolts|Metal|3 mm diameter, 20 mm length|12||
-
+|7.|Aurdino Uno|||1||
+|8.|Bluetooth Module||HC 05|1||
 # Storage sub system
+
+## 3-D Model
+
+![](https://user-images.githubusercontent.com/46896333/56467088-bd18aa80-6437-11e9-8bb1-8fd3ecb4dd01.PNG) 
+
+![](https://user-images.githubusercontent.com/46896333/56467085-b2f6ac00-6437-11e9-9218-0edd222c9d4d.PNG)
+
 
 ## BILL OF MATERIALS:
 
@@ -23,6 +31,11 @@
 |4.|Thumbpins||2 cm length|12||
 
 # Sowing sub system
+
+## 3D Model
+
+![](https://user-images.githubusercontent.com/46896333/56467077-a6725380-6437-11e9-9a74-420f05fb5d69.PNG)
+
 
 ## BILL OF MATERIALS
 
@@ -38,5 +51,3 @@
 
 |Sl.no|Part Name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
 |-----|---------|------------------------------------------|--------------------------|-----------------|----------------------------|
-|1.|Aurdino Uno|||1||
-|2.|Bluetooth Module||HC 05|1||
