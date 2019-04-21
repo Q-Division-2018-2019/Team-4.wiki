@@ -45,9 +45,3 @@
 |2.|Cover|Acrylic sheet|It is square in shape of dimension 8 cm * 8 cm with two slots at top and bottom and a slot for movement of dispensing unit|1|Laser cutting|
 |3.|Nylon rod|Nylon|Thickness of 2 cm |1|Drilling a hole of 1 cm deep|
 
-# Controlling sub system:
-
-## BILL OF MATERIALS:
-
-|Sl.no|Part Name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
-|-----|---------|------------------------------------------|--------------------------|-----------------|----------------------------|
