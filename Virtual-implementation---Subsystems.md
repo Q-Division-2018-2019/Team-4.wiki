@@ -22,6 +22,8 @@
 
 
 ## BILL OF MATERIALS:
+ ![rohan 2920](https://user-images.githubusercontent.com/46932604/56602820-eeea6680-661b-11e9-99da-1dd1277245d7.png)
+
 
 |Sl.no|Part Name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
 |-----|---------|------------------------------------------|--------------------------|-----------------|----------------------------|
