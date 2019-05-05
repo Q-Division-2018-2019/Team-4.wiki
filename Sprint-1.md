@@ -6,3 +6,6 @@ A metallic base of dimension 17 cm * 22 cm was taken. Holes of particular diamet
 
 ## Interaction aspect:
 
+
+A bluetooth module was used for the interaction between the chassis and the wheel. A suitable program was written for the controlling the motors which were used for the motion of the bot using the bluetooth module. An app was created in MIT app inventor software for the same.
+
