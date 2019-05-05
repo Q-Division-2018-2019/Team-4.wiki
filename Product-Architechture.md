@@ -7,7 +7,7 @@
    |3| Power supply unit|
    |4| Digging unit|
    |5| Movement unit|
-   |6| Watering unit|
+  
 
 ## Clustering of Sub systems:
 
@@ -18,27 +18,27 @@
   
  ###   Sub system 1:Storage unit
  
-  |||Sowing unit|Power supply unit|Digging unit|Movement unit|Watering unit|
-  |--|--|-------|-----------------|------------|-------------|--------------|
-  ||Energy|0|0|0|0|0|
-  |Storage|Data|0|0|0|0|0|
-  |unit|material|1|0|0|0|1|
-  ||spacial|1|0|0|0|1|
+  |||Sowing unit|Power supply unit|Digging unit|Movement unit|
+  |--|--|-------|-----------------|------------|-------------|
+  ||Energy|0|0|0|0|
+  |Storage|Data|0|0|0|0|
+  |unit|material|1|0|0|0|
+  ||spacial|1|0|0|0|
 
 Justification:
 
-There is transfer of materials that is seeds and water from storage unit to sowing unit. There is spacial contact between storage unit and  sowing unit and also between storage unit watering unit. This storage  unit is place above the chassis. 
+There is transfer of materials that is seeds and water from storage unit to sowing unit. There is spacial contact between storage unit . This storage  unit is place above the chassis. 
 
 
 
   ###   Sub system 2:Sowing unit
  
-  |||Storage unit|Power supply unit|Digging unit|Movement unit|Watering unit|
-  |--|--|-------|-----------------|------------|-------------|--------------|
-  ||Energy|0|0|0|0|0|
-  |Sowing |Data|0|0|0|0|0|
-  |unit|material|0|0|0|0|0|
-  ||spacial|1|1|1|0|0|
+  |||Storage unit|Power supply unit|Digging unit|Movement unit|
+  |--|--|-------|-----------------|------------|-------------|
+  ||Energy|0|0|0|0|
+  |Sowing |Data|0|0|0|0|
+  |unit|material|0|0|0|0|
+  ||spacial|1|1|1|0|
 
 Justification:
 
@@ -47,12 +47,12 @@ There is spacial contact between sowing unit and storage unit and also between s
 
  ###   Sub system 3:Power supply unit
  
-  |||Storage unit|Sowing unit|Digging unit|Movement unit|Watering unit|
-  |--|--|-------|-----------------|------------|-------------|--------------|
-  ||Energy|1|1|1|1|1|
-  |Power supply|Data|0|0|0|0|0|
-  |unit|material|0|0|0|0|0|
-  ||spacial|1|1|1|0|0|
+  |||Storage unit|Sowing unit|Digging unit|Movement unit|
+  |--|--|-------|-----------------|------------|-------------|
+  ||Energy|1|1|1|1|
+  |Power supply|Data|0|0|0|0|
+  |unit|material|0|0|0|0|
+  ||spacial|1|1|1|0|
 
 Justification:
 
@@ -60,12 +60,12 @@ There is flow of  energy from power supply unit to storage unit, sowing unit,dig
 
   ###   Sub system 4:Digging unit 
  
-  |||Storage unit|Sowing unit|Power supply unit|Movement unit|Watering unit|
-  |--|--|-------|-----------------|------------|-------------|--------------|
-  ||Energy|0|0|0|0|0|
-  |Digging|Data|0|0|0|0|0|
-  |unit|material|0|0|0|0|0|
-  ||spacial|0|1|0|0|0|
+  |||Storage unit|Sowing unit|Power supply unit|Movement unit|
+  |--|--|-------|-----------------|------------|-------------|
+  ||Energy|0|0|0|0|
+  |Digging|Data|0|0|0|0|
+  |unit|material|0|0|0|0|
+  ||spacial|0|1|0|0|
 
 Justification:
 
@@ -75,28 +75,18 @@ There is connection between digging unit and power supply unit through wire. Thi
 
    ###   Sub system 5:Movement unit
  
-  |||storage unit|sowing unit|Power supply unit|Digging unit|Watering unit|
-  |--|--|-------|-----------------|------------|-------------|--------------|
-  ||Energy|0|0|0|0|0|
-  |Movement|Data|0|0|0|0|0|
-  |unit|material|0|0|0|0|0|
-  ||spacial|0|0|1|0|0|
+  |||storage unit|sowing unit|Power supply unit|Digging unit|
+  |--|--|-------|-----------------|------------|-------------|
+  ||Energy|0|0|0|0|
+  |Movement|Data|0|0|0|0|
+  |unit|material|0|0|0|0|
+  ||spacial|0|0|1|0|
 
 Justification:
 
 There is spacial contact between movement unit and digging unit. The movement unit is below the chassis.
 
-  ###   Sub system 6:Watering unit
  
-  |||Storage unit|Sowing unit|Power supply unit|Digging unit|Movement unit|
-  |--|--|-------|-----------------|------------|-------------|--------------|
-  ||Energy|0|0|0|0|0|
-  |Watering|Data|0|0|0|0|0|
-  |unit|material|0|0|0|0|0|
-  ||spacial|1|0|1|0|0|
-
-Justification:
-There is spacial contact that is channels between watering unit and storage unit.there is connection of wire between watering unit and power unit. The watering unit is placed above the chassis.  
 
  
 
