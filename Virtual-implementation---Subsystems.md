@@ -1,11 +1,11 @@
-![](https://user-images.githubusercontent.com/46916935/57197969-fea66b00-6f8a-11e9-8556-6762149936bf.png)# Movement sub system
+# Movement sub system
 ![rohan 2920](https://user-images.githubusercontent.com/46932604/56602820-eeea6680-661b-11e9-99da-1dd1277245d7.png)
 ## 2.
 ![Rohan 2920 ](https://user-images.githubusercontent.com/46932604/56603342-358c9080-661d-11e9-9c54-08d89d640ac5.png)
 
 ## Circuit Diagram
 
-
+![](https://user-images.githubusercontent.com/46916935/57197969-fea66b00-6f8a-11e9-8556-6762149936bf.png)
 
 ## BILL OF MATERIALS:
 
