@@ -122,3 +122,8 @@ digitalWrite(d2,LOW);
 
 
 }
+
+## Picture
+
+
+![](https://user-images.githubusercontent.com/46896333/57205695-e4e24380-6fdd-11e9-86d9-e2e96c67f356.PNG)
